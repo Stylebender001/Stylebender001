@@ -40,20 +40,22 @@ I believe in learning by doing — building practical labs, investigating securi
 
 ## 🚀 Featured Projects
 
-### 1. Splunk Web Attack Investigations
+### 1. Vulnerability Assessment and Penetration Testing
+A practical web application security assessment exploring common vulnerabilities in a controlled environment.
+
+[View Project →](https://github.com/Stylebender001/broadway-infosys-vapt-assessment)
+
+### 2. Splunk Web Attack Investigations
 A collection of four hands-on SIEM investigations covering SQL injection, reflected XSS, suspicious file uploads, and SSH authentication failures.
 
 [View Project →](https://github.com/Stylebender001/splunk-web-attack-investigations)
 
-### 2. Network Traffic Investigation — Reverse Shell Activity
+### 3. Network Traffic Investigation — Reverse Shell Activity
 A Wireshark-based investigation analysing suspicious network communication and reverse shell activity in a controlled environment.
 
 [View Project →](https://github.com/Stylebender001/network-traffic-reverse-shell-investigation)
 
-### 3. DVWA Vulnerability Assessment
-A practical web application security assessment exploring common vulnerabilities in a controlled environment.
 
-[View Project →](https://github.com/Stylebender001/dvwa-vulnerability-assessment)
 
 ## 🎓 Certifications & Professional Training
 
